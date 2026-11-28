@@ -2,11 +2,11 @@
 
 ## Contexto
 
-Leia `README.md`, `docs/produto/prd-v1.md` e a história relacionada antes de alterar o projeto. A fase atual é Produto (checkpoint 02). O nome é Contract Analyzer; documentação em português, identificadores de código em inglês.
+Leia `README.md`, `docs/produto/prd-v1.md` e a história relacionada antes de alterar o projeto. A fase atual é Protótipo (checkpoint 03). Consulte `docs/diario/checkpoint-03.md` para pendências e entregas dos próximos encontros. O nome é Contract Analyzer; documentação em português, identificadores de código em inglês.
 
 ## Stack e limites
 
-- Nesta fase: Markdown, JSON e scripts Node.js 22+, sem dependências de runtime externas.
+- Nesta fase: HTML, CSS e JavaScript nativos no protótipo, além de Markdown, JSON e scripts Node.js 22+, sem dependências de runtime externas.
 - Stack do MVP, provedor de IA e hospedagem ainda não aprovados. Não os apresente como decisões tomadas.
 - LikeC4 C1/C2 será entregue em `architecture/`; proposta em `docs/adr/0001-recorte-e-arquitetura.md`.
 - Não implementar funcionalidades fora da história solicitada. Antes de adicionar dependências, documentar finalidade, custo e alternativa.

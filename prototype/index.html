@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contract Analyzer · Protótipo</title>
+<link rel="stylesheet" href="style.css">
+<script src="cases.js" defer></script>
+<script src="prototype.js" defer></script>
+<header><div class="wrap"><a href="./index.html">Contract Analyzer</a><span>Protótipo</span></div></header>
+<main class="wrap">
+  <section id="upload">
+    <h1 tabindex="-1">Analise um contrato</h1>
+    <p class="intro">Veja o resumo, as obrigações, as multas e os pontos de atenção. Confira cada achado no trecho e na página de origem.</p>
+    <form id="sample-form" class="panel">
+      <h2>Escolha um PDF de exemplo</h2>
+      <p>No MVP, o arquivo deve estar em português, ter texto selecionável, até 20 páginas e 10 MB, sem senha.</p>
+      <label for="sample">Contrato sintético</label>
+      <select id="sample">
+        <option value="a">A · Manutenção de equipamentos</option>
+        <option value="b">B · Suporte técnico</option>
+        <option value="error">Exemplo rejeitado · PDF digitalizado</option>
+      </select>
+      <p id="upload-error" role="alert"></p>
+      <button>Continuar</button>
+    </form>
+  </section>
+  <section id="confirm" hidden>
+    <h1 tabindex="-1">Confirme a análise</h1>
+    <div class="panel">
+      <p>Arquivo selecionado <strong id="filename"></strong></p>
+      <p>Esta demonstração usa um contrato sintético e respostas fixas no navegador. O destinatário e a política de dados serão informados antes de qualquer envio no MVP.</p>
+      <div class="actions"><button id="analyze">Analisar exemplo</button><button class="secondary" id="back">Voltar</button></div>
+    </div>
+  </section>
+  <section id="processing" hidden>
+    <h1 tabindex="-1">Análise em andamento</h1>
+    <p>Aguarde o resumo do contrato de exemplo.</p>
+    <button class="secondary" id="cancel">Cancelar análise</button>
+  </section>
+  <section id="result" hidden>
+    <div class="result-head">
+      <div><h1 tabindex="-1">Resultado da análise</h1><p id="contract-name"></p></div>
+      <button class="secondary" id="end">Encerrar sessão</button>
+    </div>
+    <p class="note">Análise simulada. Confira as informações no documento de exemplo.</p>
+    <div id="findings"></div>
+    <dialog id="source" aria-labelledby="source-title">
+      <form method="dialog"><button class="secondary">Fechar fonte</button></form>
+      <h2 id="source-title"></h2>
+      <p id="source-text"></p>
+      <a id="source-link" target="_blank" rel="noopener">Abrir contrato de exemplo em outra aba</a>
+    </dialog>
+  </section>
+  <section id="ended" hidden>
+    <h1 tabindex="-1">Sessão encerrada</h1>
+    <p>O resultado foi removido da tela.</p>
+    <button id="restart">Analisar outro exemplo</button>
+  </section>
+</main>
+</html>
