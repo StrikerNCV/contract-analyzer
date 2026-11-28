@@ -6,7 +6,7 @@ O PRD v1 e as histórias dos encontros anteriores orientaram as telas. Discovery
 - [ADR de design](../adr/0002-sistema-de-design.md) com sistema próprio em HTML e CSS.
 - [Roteiro de teste](../../prototype/teste-usabilidade.md) com dois contratos fictícios e gabarito.
 
-O agente manteve uma fonte de dados sintéticos compartilhada para a interface e os documentos. Faltam duas sessões com usuários reais, registro das observações e revisão por outro integrante com a CI verde. A tag checkpoint-03 deve identificar o snapshot da entrega.
+A interface e os documentos usam a mesma fonte de dados sintéticos. Faltam duas sessões com usuários reais, registro das observações e revisão por outro integrante com a CI verde. A tag checkpoint-03 deve identificar o snapshot da entrega.
 
 ## Verificação
 
