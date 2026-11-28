@@ -10,6 +10,8 @@ A interface e os documentos usam a mesma fonte de dados sintéticos. Faltam duas
 
 ## Verificação
 
+Nicholas abriu o protótipo no navegador e relatou que o fluxo foi validado. O relato registra uma validação do protótipo. As sessões comparativas com tempo e acertos permanecem pendentes.
+
 Na primeira execução, `node scripts/check.mjs` interpretou os parâmetros da URL de cada caso como parte do nome do arquivo. O README passou a apontar para o HTML e explicar como escolher o caso. A verificação local foi repetida com `node scripts/check.mjs`, `node --check` nos dois arquivos JavaScript e `git diff --cached --check`.
 
 ## Continuidade semanal
