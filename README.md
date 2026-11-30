@@ -6,7 +6,7 @@ Repositório: [StrikerNCV/contract-analyzer](https://github.com/StrikerNCV/contr
 
 **Proposta:** envie um contrato em PDF e receba uma síntese das cláusulas, obrigações, multas e pontos de atenção, com trechos e páginas para conferir no original.
 
-**Fase:** preparação do checkpoint 02 — Produto. Documentação v1 elaborada para revisão do POD; discovery com usuários ainda pendente. O MVP ainda não está implementado.
+**Fase:** checkpoint 03 — Protótipo. Telas e roteiro preparados. Sessões com usuários, discovery e aceite do POD pendentes. O MVP ainda não está implementado.
 
 ## POD e papéis
 
@@ -24,6 +24,8 @@ Os nomes foram informados pelo usuário. A distribuição de papéis é uma prop
 3. [Histórias e critérios de aceite](docs/specs/historias.md).
 4. [Checklist da aula 2](docs/produto/checklist-aula-02.md).
 5. [Discovery: evidências e plano](docs/produto/discovery.md).
+6. [Como abrir e testar o protótipo](prototype/README.md).
+7. [Diário do checkpoint 03 e continuidade semanal](docs/diario/checkpoint-03.md).
 
 ## Estrutura da disciplina
 
