@@ -12,8 +12,7 @@ Repositório: [StrikerNCV/contract-analyzer](https://github.com/StrikerNCV/contr
 
 | Integrante | Papel proposto | Responsabilidade |
 | --- | --- | --- |
-| Nicholas Capone Villela | Produto e discovery (proposto) | Entrevistas, escopo, PRD e aceite |
-| André dos Santos | Engenharia e arquitetura (proposto) | Implementação, integração, LikeC4 e deploy |
+| Nicholas Capone Villela | Produto e discovery (proposto) |  Implementação, integração, LikeC4 e deploy, entrevistas, escopo, PRD e aceite |
 | Roberto Antonio da Silva | Qualidade e IA (proposto) | Evals, testes, segurança e roteiro da demo |
 
 Os nomes foram informados pelo usuário. A distribuição de papéis é uma proposta para confirmação do grupo. Os três integrantes revisam PRs e devem conseguir explicar o código.
