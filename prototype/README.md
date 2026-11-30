@@ -1,5 +1,8 @@
 # Protótipo — checkpoint 03
 
-Planejar telas de envio/limites, confirmação do processamento, andamento/erro e resultado com fontes. Usar apenas contrato sintético. Não há protótipo funcional nesta entrega.
+Abra `index.html` no navegador a partir de uma cópia local do repositório. Escolha um contrato sintético, confirme, confira um trecho e encerre a sessão. A opção de PDF digitalizado demonstra a rejeição no envio. Use apenas os exemplos fornecidos.
 
-Testar com ≥2 usuários: localizar uma obrigação, identificar multa, conferir página, reconhecer informação ausente e encerrar sessão. Registrar tempo/correção, dificuldades e mudanças; alternar tarefas equivalentes com leitura direta do PDF. Escolha de design system será documentada em ADR após revisão.
+A demonstração usa dados fixos, sem upload, análise de arquivos, servidor ou IA. Abra o [documento de referência](contrato.html) e use `?caso=a` ou `?caso=b` no fim do endereço para selecionar o exemplo.
+
+- [Roteiro e registro de testes](teste-usabilidade.md)
+- [ADR do sistema de design](../docs/adr/0002-sistema-de-design.md)

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrato sintético</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  @media print {
+    body { background: white; }
+    main.wrap { width: auto; padding: 0; }
+    button { display: none; }
+    article.panel { border: 0; padding: 0; margin: 0; }
+    article + article { break-before: page; }
+  }
+</style>
+<main class="wrap">
+  <button type="button" id="print">Imprimir ou salvar como PDF</button>
+</main>
+<script src="cases.js"></script>
+<script>
+  const sample = new URLSearchParams(location.search).get('caso');
+  const contract = contracts[sample === 'b' ? 'b' : 'a'];
+  const main = document.querySelector('main');
+  document.getElementById('print').addEventListener('click', () => print());
+  contract.pages.forEach((paragraphs, index) => {
+    const page = document.createElement('article');
+    page.className = 'panel';
+    page.id = 'pagina-' + (index + 1);
+    const title = document.createElement(index === 0 ? 'h1' : 'h2');
+    title.textContent = contract.name;
+    const label = document.createElement('p');
+    label.textContent = 'Contrato sintético · Página ' + (index + 1) + ' de ' + contract.pages.length;
+    page.append(title, label);
+    paragraphs.forEach((paragraph) => {
+      const body = document.createElement('p');
+      body.textContent = paragraph;
+      page.append(body);
+    });
+    main.append(page);
+  });
+  document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</html>
